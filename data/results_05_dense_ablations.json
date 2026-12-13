@@ -1,0 +1,569 @@
+{
+  "shot_allocation": "equal_1_over_K",
+  "circuit_set": "full_dense_O_n",
+  "gradient_geometry": {
+    "n2@1.10": {
+      "cos_chart_HF": 0.628,
+      "cos_spinfrob_HF": 0.7515,
+      "cos_sffrob_HF": 0.7795,
+      "corr_haar_HF": 0.897,
+      "cos_spinfrob_Hxc_Eot": 0.6681,
+      "norm_ratio_H_to_F": 1.94,
+      "cos_gF_RHF": 0.9906,
+      "cos_gF_SP": 0.9996,
+      "cos_got2_RHF": 0.9752,
+      "cos_got2_SP": 0.9979,
+      "amp_got2_RHF": 0.532,
+      "amp_got2_SP": 0.91
+    },
+    "co@1.128": {
+      "cos_chart_HF": 0.6329,
+      "cos_spinfrob_HF": 0.7364,
+      "cos_sffrob_HF": 0.7692,
+      "corr_haar_HF": 0.8741,
+      "cos_spinfrob_Hxc_Eot": 0.7266,
+      "norm_ratio_H_to_F": 2.35,
+      "cos_gF_RHF": 0.9934,
+      "cos_gF_SP": 0.9983,
+      "cos_got2_RHF": 0.963,
+      "cos_got2_SP": 0.9833,
+      "amp_got2_RHF": 0.602,
+      "amp_got2_SP": 0.851
+    },
+    "c2": {
+      "cos_chart_HF": 0.6004,
+      "cos_spinfrob_HF": 0.7481,
+      "cos_sffrob_HF": 0.804,
+      "corr_haar_HF": 0.8385,
+      "cos_spinfrob_Hxc_Eot": 0.6643,
+      "norm_ratio_H_to_F": 1.72,
+      "cos_gF_RHF": 0.9817,
+      "cos_gF_SP": 0.9994,
+      "cos_got2_RHF": 0.9893,
+      "cos_got2_SP": 0.9971,
+      "amp_got2_RHF": 0.445,
+      "amp_got2_SP": 0.938
+    },
+    "n2@1.80": {
+      "cos_chart_HF": 0.4611,
+      "cos_spinfrob_HF": 0.5491,
+      "cos_sffrob_HF": 0.7615,
+      "corr_haar_HF": 0.681,
+      "cos_spinfrob_Hxc_Eot": 0.5854,
+      "norm_ratio_H_to_F": 3.74,
+      "cos_gF_RHF": 0.955,
+      "cos_gF_SP": 0.9987,
+      "cos_got2_RHF": 0.9963,
+      "cos_got2_SP": 0.9972,
+      "amp_got2_RHF": 0.463,
+      "amp_got2_SP": 0.949
+    },
+    "n2@2.40": {
+      "cos_chart_HF": 0.4307,
+      "cos_spinfrob_HF": 0.5054,
+      "cos_sffrob_HF": 0.7474,
+      "corr_haar_HF": 0.6285,
+      "cos_spinfrob_Hxc_Eot": 0.5532,
+      "norm_ratio_H_to_F": 4.61,
+      "cos_gF_RHF": 0.9494,
+      "cos_gF_SP": 0.9988,
+      "cos_got2_RHF": 0.9998,
+      "cos_got2_SP": 0.9975,
+      "amp_got2_RHF": 0.463,
+      "amp_got2_SP": 0.959
+    },
+    "o3_12e10o": {
+      "cos_chart_HF": 0.3694,
+      "cos_spinfrob_HF": 0.4795,
+      "cos_sffrob_HF": 0.6204,
+      "corr_haar_HF": 0.682,
+      "cos_spinfrob_Hxc_Eot": 0.4324,
+      "norm_ratio_H_to_F": 3.03,
+      "cos_gF_RHF": 0.9875,
+      "cos_gF_SP": 0.9968,
+      "cos_got2_RHF": 0.9794,
+      "cos_got2_SP": 0.9856,
+      "amp_got2_RHF": 0.522,
+      "amp_got2_SP": 0.775
+    },
+    "cr2_r168_12e12o": {
+      "cos_chart_HF": 0.2875,
+      "cos_spinfrob_HF": 0.3609,
+      "cos_sffrob_HF": 0.616,
+      "corr_haar_HF": 0.4326,
+      "cos_spinfrob_Hxc_Eot": 0.2911,
+      "norm_ratio_H_to_F": 10.12,
+      "cos_gF_RHF": 0.9609,
+      "cos_gF_SP": 0.9962,
+      "cos_got2_RHF": 0.9945,
+      "cos_got2_SP": 0.9969,
+      "amp_got2_RHF": 0.554,
+      "amp_got2_SP": 0.885
+    },
+    "cr2_r240_12e12o": {
+      "cos_chart_HF": 0.306,
+      "cos_spinfrob_HF": 0.3942,
+      "cos_sffrob_HF": 0.6402,
+      "corr_haar_HF": 0.4876,
+      "cos_spinfrob_Hxc_Eot": 0.2995,
+      "norm_ratio_H_to_F": 14.03,
+      "cos_gF_RHF": 0.9712,
+      "cos_gF_SP": 0.9941,
+      "cos_got2_RHF": 0.9966,
+      "cos_got2_SP": 0.9946,
+      "amp_got2_RHF": 0.484,
+      "amp_got2_SP": 0.823
+    }
+  },
+  "protocol_variances_mEh2": {
+    "n2@1.10_120k": {
+      "Random_Dense_Balance": {
+        "K": 16,
+        "CZ": 105.0,
+        "Var_H": 15.73,
+        "Var_F": 2.169,
+        "Var_C": 1.326,
+        "Var_ot": 1.445
+      },
+      "Pool_Selected_Haar_500": {
+        "K": 12,
+        "CZ": 102.7,
+        "Var_H": 3.992,
+        "Var_F": 1.268,
+        "Var_C": 1.216,
+        "Var_ot": 0.986
+      },
+      "Derand_Dense_Iso": {
+        "K": 24,
+        "CZ": 92.5,
+        "Var_H": 2.512,
+        "Var_F": 0.781,
+        "Var_C": 0.783,
+        "Var_ot": 0.818
+      },
+      "Derand_Dense_RHF": {
+        "K": 15,
+        "CZ": 90.1,
+        "Var_H": 2.348,
+        "Var_F": 0.665,
+        "Var_C": 0.973,
+        "Var_ot": 0.939
+      },
+      "Derand_Dense_Honly": {
+        "K": 21,
+        "CZ": 93.1,
+        "Var_H": 1.646,
+        "Var_F": 0.693,
+        "Var_C": 1.101,
+        "Var_ot": 1.01
+      },
+      "Derand_Dense_Bal": {
+        "K": 16,
+        "CZ": 86.8,
+        "Var_H": 1.941,
+        "Var_F": 0.599,
+        "Var_C": 1.132,
+        "Var_ot": 1.094
+      },
+      "Derand_Dense_Comp": {
+        "K": 19,
+        "CZ": 88.4,
+        "Var_H": 2.207,
+        "Var_F": 0.718,
+        "Var_C": 0.699,
+        "Var_ot": 0.651
+      }
+    },
+    "co@1.128_120k": {
+      "Random_Dense_Balance": {
+        "K": 23,
+        "CZ": 107.1,
+        "Var_H": 9.334,
+        "Var_F": 1.803,
+        "Var_C": 1.775,
+        "Var_ot": 1.942
+      },
+      "Pool_Selected_Haar_500": {
+        "K": 23,
+        "CZ": 107.1,
+        "Var_H": 3.945,
+        "Var_F": 1.105,
+        "Var_C": 1.529,
+        "Var_ot": 1.473
+      },
+      "Derand_Dense_Iso": {
+        "K": 66,
+        "CZ": 99.9,
+        "Var_H": 2.252,
+        "Var_F": 0.628,
+        "Var_C": 1.387,
+        "Var_ot": 1.392
+      },
+      "Derand_Dense_RHF": {
+        "K": 24,
+        "CZ": 92.8,
+        "Var_H": 1.606,
+        "Var_F": 0.473,
+        "Var_C": 1.831,
+        "Var_ot": 1.74
+      },
+      "Derand_Dense_Honly": {
+        "K": 33,
+        "CZ": 95.0,
+        "Var_H": 1.302,
+        "Var_F": 0.547,
+        "Var_C": 1.699,
+        "Var_ot": 1.487
+      },
+      "Derand_Dense_Bal": {
+        "K": 23,
+        "CZ": 89.4,
+        "Var_H": 1.552,
+        "Var_F": 0.473,
+        "Var_C": 1.824,
+        "Var_ot": 1.684
+      },
+      "Derand_Dense_Comp": {
+        "K": 27,
+        "CZ": 94.7,
+        "Var_H": 1.633,
+        "Var_F": 0.667,
+        "Var_C": 1.02,
+        "Var_ot": 1.02
+      }
+    },
+    "c2@1.24_120k": {
+      "Random_Dense_Balance": {
+        "K": 19,
+        "CZ": 106.1,
+        "Var_H": 20.588,
+        "Var_F": 4.941,
+        "Var_C": 4.281,
+        "Var_ot": 2.138
+      },
+      "Pool_Selected_Haar_500": {
+        "K": 14,
+        "CZ": 104.0,
+        "Var_H": 8.051,
+        "Var_F": 2.546,
+        "Var_C": 2.748,
+        "Var_ot": 1.246
+      },
+      "Derand_Dense_Iso": {
+        "K": 25,
+        "CZ": 94.6,
+        "Var_H": 6.23,
+        "Var_F": 2.031,
+        "Var_C": 1.885,
+        "Var_ot": 1.195
+      },
+      "Derand_Dense_RHF": {
+        "K": 19,
+        "CZ": 88.0,
+        "Var_H": 5.256,
+        "Var_F": 1.464,
+        "Var_C": 1.7,
+        "Var_ot": 1.116
+      },
+      "Derand_Dense_Honly": {
+        "K": 19,
+        "CZ": 88.6,
+        "Var_H": 2.835,
+        "Var_F": 1.443,
+        "Var_C": 1.719,
+        "Var_ot": 0.862
+      },
+      "Derand_Dense_Bal": {
+        "K": 19,
+        "CZ": 91.6,
+        "Var_H": 3.297,
+        "Var_F": 1.283,
+        "Var_C": 1.615,
+        "Var_ot": 0.943
+      },
+      "Derand_Dense_Comp": {
+        "K": 23,
+        "CZ": 93.2,
+        "Var_H": 3.729,
+        "Var_F": 1.408,
+        "Var_C": 1.418,
+        "Var_ot": 0.704
+      }
+    },
+    "n2@1.80_120k": {
+      "Random_Dense_Balance": {
+        "K": 21,
+        "CZ": 106.7,
+        "Var_H": 26.391,
+        "Var_F": 2.023,
+        "Var_C": 1.235,
+        "Var_ot": 1.265
+      },
+      "Pool_Selected_Haar_500": {
+        "K": 14,
+        "CZ": 104.0,
+        "Var_H": 7.674,
+        "Var_F": 1.213,
+        "Var_C": 1.019,
+        "Var_ot": 0.711
+      },
+      "Derand_Dense_Iso": {
+        "K": 31,
+        "CZ": 96.3,
+        "Var_H": 4.333,
+        "Var_F": 0.842,
+        "Var_C": 0.668,
+        "Var_ot": 0.604
+      },
+      "Derand_Dense_RHF": {
+        "K": 18,
+        "CZ": 91.1,
+        "Var_H": 3.381,
+        "Var_F": 0.669,
+        "Var_C": 0.633,
+        "Var_ot": 0.561
+      },
+      "Derand_Dense_Honly": {
+        "K": 28,
+        "CZ": 92.4,
+        "Var_H": 1.519,
+        "Var_F": 0.604,
+        "Var_C": 0.735,
+        "Var_ot": 0.4
+      },
+      "Derand_Dense_Bal": {
+        "K": 21,
+        "CZ": 88.0,
+        "Var_H": 2.43,
+        "Var_F": 0.549,
+        "Var_C": 0.647,
+        "Var_ot": 0.504
+      },
+      "Derand_Dense_Comp": {
+        "K": 25,
+        "CZ": 89.0,
+        "Var_H": 2.658,
+        "Var_F": 0.616,
+        "Var_C": 0.588,
+        "Var_ot": 0.422
+      }
+    },
+    "n2@2.40_120k": {
+      "Random_Dense_Balance": {
+        "K": 28,
+        "CZ": 108.0,
+        "Var_H": 21.122,
+        "Var_F": 1.24,
+        "Var_C": 0.483,
+        "Var_ot": 1.023
+      },
+      "Derand_Dense_Iso": {
+        "K": 30,
+        "CZ": 96.4,
+        "Var_H": 1.579,
+        "Var_F": 0.258,
+        "Var_C": 0.216,
+        "Var_ot": 0.273
+      },
+      "Derand_Dense_RHF": {
+        "K": 23,
+        "CZ": 92.9,
+        "Var_H": 0.964,
+        "Var_F": 0.161,
+        "Var_C": 0.215,
+        "Var_ot": 0.208
+      },
+      "Derand_Dense_Honly": {
+        "K": 24,
+        "CZ": 91.2,
+        "Var_H": 0.253,
+        "Var_F": 0.088,
+        "Var_C": 0.22,
+        "Var_ot": 0.133
+      },
+      "Derand_Dense_Bal": {
+        "K": 28,
+        "CZ": 92.7,
+        "Var_H": 0.378,
+        "Var_F": 0.079,
+        "Var_C": 0.213,
+        "Var_ot": 0.155
+      },
+      "Derand_Dense_Comp": {
+        "K": 31,
+        "CZ": 88.9,
+        "Var_H": 0.782,
+        "Var_F": 0.117,
+        "Var_C": 0.182,
+        "Var_ot": 0.154
+      }
+    },
+    "cr2@1.68_240k": {
+      "Random_Dense_Balance": {
+        "K": 34,
+        "CZ": 256.2,
+        "Var_H": 83.415,
+        "Var_F": 1.357,
+        "Var_C": 6.372,
+        "Var_ot": 4.355
+      },
+      "Derand_Dense_Honly": {
+        "K": 43,
+        "CZ": 232.5,
+        "Var_H": 2.51,
+        "Var_F": 0.639,
+        "Var_C": 2.421,
+        "Var_ot": 1.134
+      },
+      "Derand_Dense_Bal": {
+        "K": 34,
+        "CZ": 226.4,
+        "Var_H": 5.361,
+        "Var_F": 0.404,
+        "Var_C": 1.717,
+        "Var_ot": 0.936
+      },
+      "Derand_Dense_Comp": {
+        "K": 38,
+        "CZ": 223.2,
+        "Var_H": 4.241,
+        "Var_F": 0.56,
+        "Var_C": 1.522,
+        "Var_ot": 0.77
+      }
+    }
+  },
+  "prior_ablation": {
+    "h2o": {
+      "SP_full": {
+        "K": 30,
+        "var_H": 0.461,
+        "var_F": 0.238
+      },
+      "RHF": {
+        "K": 30,
+        "var_H": 0.519,
+        "var_F": 0.288
+      },
+      "Smix_RHFg": {
+        "K": 42,
+        "var_H": 0.728,
+        "var_F": 0.401
+      }
+    },
+    "n2_1.10": {
+      "SP_full": {
+        "K": 16,
+        "var_H": 1.941,
+        "var_F": 0.599
+      },
+      "RHF": {
+        "K": 15,
+        "var_H": 2.348,
+        "var_F": 0.665
+      },
+      "Smix_RHFg": {
+        "K": 19,
+        "var_H": 2.717,
+        "var_F": 0.904
+      }
+    },
+    "n2_2.40": {
+      "SP_full": {
+        "K": 28,
+        "var_H": 0.378,
+        "var_F": 0.079
+      },
+      "RHF": {
+        "K": 23,
+        "var_H": 0.964,
+        "var_F": 0.161
+      },
+      "Smix_RHFg": {
+        "K": 23,
+        "var_H": 0.603,
+        "var_F": 0.156
+      }
+    },
+    "h6": {
+      "SP_full": {
+        "K": 36,
+        "var_H": 1.574,
+        "var_F": 0.665
+      },
+      "RHF": {
+        "K": 35,
+        "var_H": 2.225,
+        "var_F": 0.968
+      },
+      "Smix_RHFg": {
+        "K": 40,
+        "var_H": 3.844,
+        "var_F": 1.964
+      }
+    }
+  },
+  "kappa_sweep": {
+    "h2o": {
+      "0.002": {
+        "K": 27,
+        "var_H": 0.44,
+        "var_F": 0.242,
+        "tot_2rdm": 1663.6,
+        "cond_M": 11356.6
+      },
+      "0.005": {
+        "K": 30,
+        "var_H": 0.461,
+        "var_F": 0.238,
+        "tot_2rdm": 1395.6,
+        "cond_M": 6453.1
+      },
+      "0.010": {
+        "K": 35,
+        "var_H": 0.417,
+        "var_F": 0.244,
+        "tot_2rdm": 1170.3,
+        "cond_M": 4058.7
+      },
+      "0.020": {
+        "K": 41,
+        "var_H": 0.439,
+        "var_F": 0.247,
+        "tot_2rdm": 975.6,
+        "cond_M": 2528.0
+      }
+    },
+    "n2_1.10": {
+      "0.002": {
+        "K": 18,
+        "var_H": 1.861,
+        "var_F": 0.638,
+        "tot_2rdm": 1398.0,
+        "cond_M": 22664.1
+      },
+      "0.005": {
+        "K": 16,
+        "var_H": 1.941,
+        "var_F": 0.599,
+        "tot_2rdm": 791.9,
+        "cond_M": 4915.1
+      },
+      "0.010": {
+        "K": 21,
+        "var_H": 2.075,
+        "var_F": 0.621,
+        "tot_2rdm": 681.9,
+        "cond_M": 4508.4
+      },
+      "0.020": {
+        "K": 19,
+        "var_H": 1.964,
+        "var_F": 0.615,
+        "tot_2rdm": 749.1,
+        "cond_M": 3443.7
+      }
+    }
+  },
+  "total_sec": 261.7
+}

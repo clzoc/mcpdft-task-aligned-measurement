@@ -1,0 +1,15 @@
+# Core R2 protocol (tads/, benchmarks, offline audits, figure generation)
+numpy==2.2.6
+scipy==1.15.3
+pyscf==2.13.1
+matplotlib==3.10.3
+reportlab==5.1.0
+pypdf==6.19.0
+Pillow==12.3.0
+
+# Tianyan-176 quantum cloud SDK (required only for live hardware submission/fetching)
+cqlib==1.3.11
+
+# Optional open-source SDP reference (solely for SI Table S16 SV+DQG column)
+cvxpy==1.7.5
+clarabel==0.11.1

@@ -1,0 +1,85 @@
+{
+  "description": "Coordinate-invariant gradient alignment (E_H vs E_F, RHF vs SP vs CASCI) and 12-arm derandomization benchmark across Dense O(n) (L=n) and Half-Depth Brick-Wall (L=ceil(n/2)), including H-only, Balanced, Comp(H,C,ot), PDFT-only, Pool-Selected Haar-500, and RHF controls.",
+  "gradient_geometry": {
+    "n2@1.10": {"cos_chart_HF": 0.6280, "cos_spinfrob_HF": 0.7515, "cos_sffrob_HF": 0.7795, "corr_haar_HF": 0.8970, "cos_spinfrob_Hxc_Eot": 0.6681, "norm_ratio_H_to_F": 1.94, "cos_gF_RHF": 0.9906, "cos_gF_SP": 0.9996, "cos_got2_RHF": 0.9752, "cos_got2_SP": 0.9979, "amp_got2_RHF": 0.532, "amp_got2_SP": 0.910},
+    "co@1.128": {"cos_chart_HF": 0.6329, "cos_spinfrob_HF": 0.7364, "cos_sffrob_HF": 0.7692, "corr_haar_HF": 0.8741, "cos_spinfrob_Hxc_Eot": 0.7266, "norm_ratio_H_to_F": 2.35, "cos_gF_RHF": 0.9934, "cos_gF_SP": 0.9983, "cos_got2_RHF": 0.9630, "cos_got2_SP": 0.9833, "amp_got2_RHF": 0.602, "amp_got2_SP": 0.851},
+    "c2": {"cos_chart_HF": 0.6004, "cos_spinfrob_HF": 0.7481, "cos_sffrob_HF": 0.8040, "corr_haar_HF": 0.8385, "cos_spinfrob_Hxc_Eot": 0.6643, "norm_ratio_H_to_F": 1.72, "cos_gF_RHF": 0.9817, "cos_gF_SP": 0.9994, "cos_got2_RHF": 0.9893, "cos_got2_SP": 0.9971, "amp_got2_RHF": 0.445, "amp_got2_SP": 0.938},
+    "n2@1.80": {"cos_chart_HF": 0.4611, "cos_spinfrob_HF": 0.5491, "cos_sffrob_HF": 0.7615, "corr_haar_HF": 0.6810, "cos_spinfrob_Hxc_Eot": 0.5854, "norm_ratio_H_to_F": 3.74, "cos_gF_RHF": 0.9550, "cos_gF_SP": 0.9987, "cos_got2_RHF": 0.9963, "cos_got2_SP": 0.9972, "amp_got2_RHF": 0.463, "amp_got2_SP": 0.949},
+    "n2@2.40": {"cos_chart_HF": 0.4307, "cos_spinfrob_HF": 0.5054, "cos_sffrob_HF": 0.7474, "corr_haar_HF": 0.6285, "cos_spinfrob_Hxc_Eot": 0.5532, "norm_ratio_H_to_F": 4.61, "cos_gF_RHF": 0.9494, "cos_gF_SP": 0.9988, "cos_got2_RHF": 0.9998, "cos_got2_SP": 0.9975, "amp_got2_RHF": 0.463, "amp_got2_SP": 0.959},
+    "o3_12e10o": {"cos_chart_HF": 0.3694, "cos_spinfrob_HF": 0.4795, "cos_sffrob_HF": 0.6204, "corr_haar_HF": 0.6820, "cos_spinfrob_Hxc_Eot": 0.4324, "norm_ratio_H_to_F": 3.03, "cos_gF_RHF": 0.9875, "cos_gF_SP": 0.9968, "cos_got2_RHF": 0.9794, "cos_got2_SP": 0.9856, "amp_got2_RHF": 0.522, "amp_got2_SP": 0.775},
+    "cr2_r168_12e12o": {"cos_chart_HF": 0.2875, "cos_spinfrob_HF": 0.3609, "cos_sffrob_HF": 0.6160, "corr_haar_HF": 0.4326, "cos_spinfrob_Hxc_Eot": 0.2911, "norm_ratio_H_to_F": 10.12, "cos_gF_RHF": 0.9609, "cos_gF_SP": 0.9962, "cos_got2_RHF": 0.9945, "cos_got2_SP": 0.9969, "amp_got2_RHF": 0.554, "amp_got2_SP": 0.885},
+    "cr2_r240_12e12o": {"cos_chart_HF": 0.3060, "cos_spinfrob_HF": 0.3942, "cos_sffrob_HF": 0.6402, "corr_haar_HF": 0.4876, "cos_spinfrob_Hxc_Eot": 0.2995, "norm_ratio_H_to_F": 14.03, "cos_gF_RHF": 0.9712, "cos_gF_SP": 0.9941, "cos_got2_RHF": 0.9966, "cos_got2_SP": 0.9946, "amp_got2_RHF": 0.484, "amp_got2_SP": 0.823}
+  },
+  "protocol_variances_mEh2": {
+    "n2@1.10_120k": {
+      "Random_Haar_300": {"K": 300, "CZ": 112.0, "Var_H": 11.383, "Var_F": 4.394, "Var_C": 2.574, "Var_ot": 1.323},
+      "Matched_K_Haar": {"K": 17, "CZ": 105.4, "Var_H": 9.663, "Var_F": 1.897, "Var_C": 1.302, "Var_ot": 1.199},
+      "Pool_Selected_Haar_500_Bal": {"K": 12, "CZ": 71.7, "Var_H": 4.936, "Var_F": 0.977, "Var_C": 1.130, "Var_ot": 1.354},
+      "Derand_Dense_On_Honly": {"K": 20, "CZ": 97.1, "Var_H": 1.538, "Var_F": 0.750, "Var_C": 1.168, "Var_ot": 1.000},
+      "Derand_Dense_On_Bal": {"K": 16, "CZ": 89.2, "Var_H": 1.846, "Var_F": 0.604, "Var_C": 1.151, "Var_ot": 1.108},
+      "Derand_Dense_On_PDFT": {"K": 16, "CZ": 87.6, "Var_H": 2.578, "Var_F": 0.537, "Var_C": 1.029, "Var_ot": 1.067},
+      "Derand_HalfBW_Honly": {"K": 25, "CZ": 50.0, "Var_H": 1.508, "Var_F": 0.769, "Var_C": 1.082, "Var_ot": 0.889},
+      "Derand_HalfBW_RHF_Kord": {"K": 21, "CZ": 49.5, "Var_H": 2.001, "Var_F": 0.741, "Var_C": 1.174, "Var_ot": 1.161},
+      "Derand_HalfBW_SP_Bal": {"K": 17, "CZ": 49.4, "Var_H": 2.028, "Var_F": 0.635, "Var_C": 1.079, "Var_ot": 1.087},
+      "Derand_HalfBW_SP_Comp": {"K": 29, "CZ": 46.9, "Var_H": 2.309, "Var_F": 0.712, "Var_C": 0.655, "Var_ot": 0.651},
+      "Derand_HalfBW_SP_PDFT": {"K": 20, "CZ": 49.2, "Var_H": 3.199, "Var_F": 0.575, "Var_C": 1.015, "Var_ot": 1.101}
+    },
+    "co@1.128_120k": {
+      "Random_Haar_300": {"K": 300, "CZ": 112.0, "Var_H": 10.441, "Var_F": 3.583, "Var_C": 2.418, "Var_ot": 2.098},
+      "Matched_K_Haar": {"K": 30, "CZ": 108.3, "Var_H": 9.894, "Var_F": 1.783, "Var_C": 1.673, "Var_ot": 1.929},
+      "Pool_Selected_Haar_500_Bal": {"K": 23, "CZ": 65.6, "Var_H": 5.139, "Var_F": 0.713, "Var_C": 2.082, "Var_ot": 2.154},
+      "Derand_Dense_On_Honly": {"K": 32, "CZ": 98.3, "Var_H": 1.271, "Var_F": 0.641, "Var_C": 1.671, "Var_ot": 1.344},
+      "Derand_Dense_On_Bal": {"K": 22, "CZ": 94.0, "Var_H": 1.555, "Var_F": 0.456, "Var_C": 1.886, "Var_ot": 1.758},
+      "Derand_Dense_On_PDFT": {"K": 22, "CZ": 91.2, "Var_H": 2.732, "Var_F": 0.390, "Var_C": 2.373, "Var_ot": 2.322},
+      "Derand_HalfBW_Honly": {"K": 30, "CZ": 51.8, "Var_H": 1.382, "Var_F": 0.631, "Var_C": 1.808, "Var_ot": 1.505},
+      "Derand_HalfBW_RHF_Kord": {"K": 25, "CZ": 52.1, "Var_H": 1.734, "Var_F": 0.508, "Var_C": 2.089, "Var_ot": 1.979},
+      "Derand_HalfBW_SP_Bal": {"K": 30, "CZ": 51.5, "Var_H": 1.718, "Var_F": 0.477, "Var_C": 2.334, "Var_ot": 2.239},
+      "Derand_HalfBW_SP_Comp": {"K": 27, "CZ": 52.3, "Var_H": 1.958, "Var_F": 0.714, "Var_C": 1.078, "Var_ot": 1.109},
+      "Derand_HalfBW_SP_PDFT": {"K": 29, "CZ": 52.1, "Var_H": 3.420, "Var_F": 0.425, "Var_C": 2.466, "Var_ot": 2.508}
+    },
+    "n2@1.80_120k": {
+      "Random_Haar_300": {"K": 300, "CZ": 112.0, "Var_H": 23.557, "Var_F": 3.010, "Var_C": 2.133, "Var_ot": 1.069},
+      "Matched_K_Haar": {"K": 24, "CZ": 107.3, "Var_H": 26.466, "Var_F": 2.073, "Var_C": 1.348, "Var_ot": 1.148},
+      "Pool_Selected_Haar_500_Bal": {"K": 14, "CZ": 83.5, "Var_H": 9.092, "Var_F": 1.075, "Var_C": 0.757, "Var_ot": 0.831},
+      "Derand_Dense_On_Honly": {"K": 27, "CZ": 94.7, "Var_H": 1.288, "Var_F": 0.606, "Var_C": 0.858, "Var_ot": 0.380},
+      "Derand_Dense_On_Bal": {"K": 20, "CZ": 92.8, "Var_H": 1.981, "Var_F": 0.507, "Var_C": 0.726, "Var_ot": 0.465},
+      "Derand_Dense_On_PDFT": {"K": 22, "CZ": 94.5, "Var_H": 3.045, "Var_F": 0.482, "Var_C": 0.676, "Var_ot": 0.518},
+      "Derand_HalfBW_Honly": {"K": 28, "CZ": 53.0, "Var_H": 1.561, "Var_F": 0.706, "Var_C": 0.905, "Var_ot": 0.415},
+      "Derand_HalfBW_RHF_Kord": {"K": 23, "CZ": 52.1, "Var_H": 3.444, "Var_F": 0.664, "Var_C": 0.652, "Var_ot": 0.621},
+      "Derand_HalfBW_SP_Bal": {"K": 24, "CZ": 50.2, "Var_H": 1.904, "Var_F": 0.504, "Var_C": 0.674, "Var_ot": 0.427},
+      "Derand_HalfBW_SP_Comp": {"K": 29, "CZ": 50.8, "Var_H": 2.226, "Var_F": 0.591, "Var_C": 0.593, "Var_ot": 0.425},
+      "Derand_HalfBW_SP_PDFT": {"K": 24, "CZ": 51.3, "Var_H": 3.167, "Var_F": 0.533, "Var_C": 0.681, "Var_ot": 0.524}
+    },
+    "n2@2.40_120k": {
+      "Random_Haar_200": {"K": 200, "CZ": 112.0, "Var_H": 27.380, "Var_F": 2.533, "Var_C": 1.386, "Var_ot": 0.907},
+      "Derand_Dense_On_Bal": {"K": 24, "CZ": 95.5, "Var_H": 0.364, "Var_F": 0.071, "Var_C": 0.219, "Var_ot": 0.155},
+      "Derand_HalfBW_Honly": {"K": 28, "CZ": 53.2, "Var_H": 0.211, "Var_F": 0.079, "Var_C": 0.223, "Var_ot": 0.127},
+      "Derand_HalfBW_RHF_Kord": {"K": 23, "CZ": 53.1, "Var_H": 0.851, "Var_F": 0.199, "Var_C": 0.241, "Var_ot": 0.244},
+      "Derand_HalfBW_SP_Bal": {"K": 27, "CZ": 51.3, "Var_H": 0.322, "Var_F": 0.072, "Var_C": 0.212, "Var_ot": 0.135},
+      "Derand_HalfBW_SP_Comp": {"K": 33, "CZ": 50.9, "Var_H": 0.520, "Var_F": 0.109, "Var_C": 0.182, "Var_ot": 0.147},
+      "Derand_HalfBW_SP_PDFT": {"K": 28, "CZ": 51.9, "Var_H": 0.531, "Var_F": 0.083, "Var_C": 0.213, "Var_ot": 0.154}
+    },
+    "c2@1.24_120k": {
+      "Random_Haar_300": {"K": 300, "CZ": 112.0, "Var_H": 20.152, "Var_F": 7.463, "Var_C": 7.943, "Var_ot": 1.772},
+      "Matched_K_Haar": {"K": 20, "CZ": 106.4, "Var_H": 20.920, "Var_F": 4.572, "Var_C": 4.175, "Var_ot": 1.840},
+      "Pool_Selected_Haar_500_Bal": {"K": 14, "CZ": 83.9, "Var_H": 8.380, "Var_F": 2.171, "Var_C": 2.212, "Var_ot": 1.443},
+      "Derand_Dense_On_Honly": {"K": 18, "CZ": 93.5, "Var_H": 2.686, "Var_F": 1.567, "Var_C": 2.028, "Var_ot": 0.820},
+      "Derand_Dense_On_Bal": {"K": 18, "CZ": 97.1, "Var_H": 3.239, "Var_F": 1.203, "Var_C": 1.563, "Var_ot": 0.856},
+      "Derand_Dense_On_PDFT": {"K": 22, "CZ": 94.7, "Var_H": 4.524, "Var_F": 1.121, "Var_C": 1.307, "Var_ot": 0.876},
+      "Derand_HalfBW_Honly": {"K": 25, "CZ": 51.5, "Var_H": 2.756, "Var_F": 1.515, "Var_C": 1.827, "Var_ot": 0.816},
+      "Derand_HalfBW_RHF_Kord": {"K": 23, "CZ": 52.5, "Var_H": 5.040, "Var_F": 1.653, "Var_C": 1.480, "Var_ot": 1.147},
+      "Derand_HalfBW_SP_Bal": {"K": 20, "CZ": 50.0, "Var_H": 3.163, "Var_F": 1.271, "Var_C": 1.523, "Var_ot": 0.841},
+      "Derand_HalfBW_SP_Comp": {"K": 23, "CZ": 52.1, "Var_H": 3.878, "Var_F": 1.509, "Var_C": 1.495, "Var_ot": 0.751},
+      "Derand_HalfBW_SP_PDFT": {"K": 20, "CZ": 50.6, "Var_H": 5.178, "Var_F": 1.202, "Var_C": 1.350, "Var_ot": 0.912}
+    },
+    "cr2@1.68_240k": {
+      "Random_Haar_200": {"K": 200, "CZ": 264.0, "Var_H": 62.212, "Var_F": 1.295, "Var_C": 9.152, "Var_ot": 6.904},
+      "Derand_Dense_On_Bal": {"K": 30, "CZ": 223.0, "Var_H": 5.449, "Var_F": 0.466, "Var_C": 2.049, "Var_ot": 1.196},
+      "Derand_HalfBW_Honly": {"K": 40, "CZ": 126.7, "Var_H": 2.302, "Var_F": 0.816, "Var_C": 3.051, "Var_ot": 1.324},
+      "Derand_HalfBW_RHF_Kord": {"K": 52, "CZ": 120.2, "Var_H": 6.447, "Var_F": 0.521, "Var_C": 2.004, "Var_ot": 1.091},
+      "Derand_HalfBW_SP_Bal": {"K": 39, "CZ": 121.3, "Var_H": 5.672, "Var_F": 0.480, "Var_C": 2.167, "Var_ot": 1.357},
+      "Derand_HalfBW_SP_Comp": {"K": 46, "CZ": 119.7, "Var_H": 5.359, "Var_F": 0.627, "Var_C": 1.564, "Var_ot": 0.828},
+      "Derand_HalfBW_SP_PDFT": {"K": 40, "CZ": 125.1, "Var_H": 12.517, "Var_F": 0.463, "Var_C": 1.992, "Var_ot": 1.291}
+    }
+  }
+}
